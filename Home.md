@@ -1,1 +1,9 @@
-Welcome to the finder wiki!
+# Finder
+
+Finder is a Command Line Interface tool which helps in finding a given
+text/pattern in a given file path(s).
+
+Major Features:
+
+1. Finds given text/pattern in the given file path(s).
+2. Iterates through all the non-executable files in a given directory path.
