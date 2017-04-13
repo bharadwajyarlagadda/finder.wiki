@@ -62,9 +62,9 @@ Ready to contribute? Here's how to set up ``finder`` for local development.
 ```
    Now you can make your changes locally.
 
-5. When you're done making changes, check that your changes pass linting and all unit tests by testing with tox across all supported Python versions
+5. When you're done making changes, check that your changes pass linting and all unit tests by testing across all supported Python versions
 ```
-    $ invoke tox
+    $ invoke test
 ```
 6. Add yourself to ``AUTHORS.rst``.
 
