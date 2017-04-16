@@ -6,4 +6,4 @@ Finder is a Command Line Interface tool which helps in finding a given text/patt
 2. Iterates through all the non-executable files in a given directory path.
 3. Avoids all the non-readable files in a given directory path.
 
-**Note**: Detailed functionality is provided in the functionality page.
+**Note**: Detailed functionality is provided at [finder/functionality](https://github.com/bharadwajyarlagadda/finder/wiki/Functionality).
