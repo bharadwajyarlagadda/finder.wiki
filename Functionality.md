@@ -14,3 +14,7 @@ Coming to the functionality, we have the API and the CLI.
 5. I personally have tested the performance and the issues are ``None`` for me atleast. You can find my performance analysis in the Performance Analysis page. If you face any of the performance issues, please report it at [finder/issues](https://github.com/bharadwajyarlagadda/finder/issues).
 6. The data from the API looks something similar to the data which was provided at [finder/schema](https://github.com/bharadwajyarlagadda/finder/wiki/Schema). The output fields are also explained in the same page.
 7. The output data is a JSON-encoded string and it is generated only when ``finder`` finds tha pattern in a given file.
+
+
+### What does the CLI do?
+The command line interface is a wrapper around the API. More information is provided at [finder/cli](https://github.com/bharadwajyarlagadda/finder/wiki/CLI).
